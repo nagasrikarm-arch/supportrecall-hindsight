@@ -36,4 +36,4 @@ The live Hindsight Cloud connection has not been verified with configured creden
 
 ## Attribution
 
-Project developer and profile attribution: **Mandalaparthi Naga Srikar (MNS)**. Hindsight integration uses the official [Hindsight Python SDK](https://docs.hindsight.vectorize.io/cloud/python-sdk/).
+Project developer and profile attribution: **Mandalaparthi Naga Srikar (MNS)**. Hindsight integration uses the official [Hindsight Python SDK](https://docs.hindsight.ai/cloud/python-sdk/).

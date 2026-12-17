@@ -7,7 +7,7 @@
 1. **Opening: support agents lose continuity** (100–140 words)  
    Introduce repeated customer issues and context that disappears between tickets.
 2. **Why persistent memory belongs in the workflow** (130–170 words)  
-   Explain the distinction between storing/retrieving accumulated experience and treating every issue as new. Link to [Hindsight's open-source project](https://github.com/vectorize-io/hindsight), its [open-source overview](https://hindsight.vectorize.io/), and the [agent-memory explainer](https://vectorize.io/what-is-agent-memory).
+   Explain the distinction between storing/retrieving accumulated experience and treating every issue as new. Link to [Hindsight's open-source project](https://github.com/hindsightai/hindsight), its [open-source overview](https://hindsight.ai/oss), and the [agent-memory explainer](https://vectorize.io/what-is-agent-memory).
 3. **What SupportRecall is** (100–140 words)  
    Describe the actual Streamlit screens and fictional Acme Retail demo data. Do not imply real customer use.
 4. **Architecture from UI to Hindsight** (150–200 words)  

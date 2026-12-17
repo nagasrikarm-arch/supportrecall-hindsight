@@ -30,7 +30,7 @@ class HindsightSettings:
     def from_environment(cls) -> "HindsightSettings":
         load_dotenv()
         api_key = os.getenv("HINDSIGHT_API_KEY", "").strip()
-        base_url = os.getenv("HINDSIGHT_BASE_URL", "https://api.hindsight.vectorize.io").strip().rstrip("/")
+        base_url = os.getenv("HINDSIGHT_BASE_URL", "https://api.hindsight.ai").strip().rstrip("/")
         bank_prefix = os.getenv("HINDSIGHT_BANK_ID", "").strip()
         missing = [
             name

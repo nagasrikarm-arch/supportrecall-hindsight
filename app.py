@@ -25,8 +25,9 @@ st.set_page_config(
 apply_styles()
 
 
+@st.cache_resource(show_spinner=False)
 def get_cached_service(api_key: str, base_url: str, bank_prefix: str) -> HindsightService:
-    """Create a service for this Streamlit run without sharing SDK clients across threads."""
+    """Reuse the SDK connection across Streamlit reruns."""
     settings = HindsightSettings(api_key=api_key, base_url=base_url, bank_prefix=bank_prefix)
     return HindsightService(create_hindsight_client(settings), settings)
 
