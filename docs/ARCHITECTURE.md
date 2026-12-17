@@ -67,7 +67,7 @@ Fictional tickets in `demo_data.py` are not preloaded. To demonstrate recall, fi
 ## Configuration and secrets
 
 - `HINDSIGHT_API_KEY`: required, loaded from the process environment or ignored local `.env` file.
-- `HINDSIGHT_BASE_URL`: optional; defaults to `https://api.hindsight.ai`.
+- `HINDSIGHT_BASE_URL`: optional; defaults to `https://api.hindsight.vectorize.io`.
 - `HINDSIGHT_BANK_ID`: required bank namespace prefix.
 
 `.gitignore` excludes `.env`, `.env.*` except `.env.example`, `.streamlit/secrets.toml`, and `.venv`. The UI tells representatives that submitted issue text and the customer ID are sent to the configured Hindsight Cloud bank. Do not use production customer data in the fictional demo.

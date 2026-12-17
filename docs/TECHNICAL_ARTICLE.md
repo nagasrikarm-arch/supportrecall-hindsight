@@ -10,13 +10,13 @@ A new support message rarely arrives in a vacuum. Its wording may be brief, but 
 
 I wanted SupportRecall to make that history explicit. The representative chooses the customer, submits a resolved ticket to memory, and later asks about a new problem. The system can then search prior experience and prepare a response that uses the returned context. That is different from simply keeping every chat message in the current browser session: a new conversation clears the visible transcript while the Hindsight bank remains separate.
 
-Hindsight organizes this workflow around three operations: retain information, recall relevant memories, and reflect on them. Its [open-source repository](https://github.com/hindsightai/hindsight) and [open-source overview](https://hindsight.ai/oss) explain the project and available interfaces. The [agent memory explainer](https://vectorize.io/what-is-agent-memory) also gives useful background on why storing experience and reasoning over it are related but distinct problems.
+Hindsight organizes this workflow around three operations: retain information, recall relevant memories, and reflect on them. Its [open-source repository](https://github.com/vectorize-io/hindsight) and [open-source overview](https://hindsight.vectorize.io/) explain the project and available interfaces. The [agent memory explainer](https://vectorize.io/what-is-agent-memory) also gives useful background on why storing experience and reasoning over it are related but distinct problems.
 
 ## SupportRecall architecture
 
 The Streamlit UI lives in `app.py`. It provides a support dashboard, customer history, an AI Support Chat, a memory-insights panel, and an About the Developer view. `supportrecall/demo_data.py` holds fictional Acme Retail and Northstar Supply tickets. The examples are not inserted into Hindsight automatically; a representative must submit the explicit retain form.
 
-The Hindsight calls live in `hindsight_service.py`, away from widget rendering. `HindsightSettings.from_environment()` reads the API key, base URL, and bank prefix from environment variables or a local `.env` file. The API key is never hardcoded. The Streamlit app caches the SDK client across reruns, while the visible messages and last operation results stay in session state.
+The Hindsight calls live in `hindsight_service.py`, away from widget rendering. `HindsightSettings.from_environment()` reads the API key, base URL, and bank prefix from environment variables or a local `.env` file. The API key is never hardcoded. The app creates its SDK client for the current Streamlit run, while the visible messages and last operation results stay in session state.
 
 Customer separation matters. Recall for one account should not accidentally search another account's support history. The service derives a bank ID from the configured prefix and stable customer identifier:
 

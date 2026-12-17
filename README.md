@@ -43,7 +43,7 @@ Read [Architecture](docs/ARCHITECTURE.md) for data flow and limits.
 
 - Python 3
 - Streamlit
-- Hindsight Cloud and the official [`hindsight-client` Python SDK](https://hindsight.ai/oss)
+- Hindsight Cloud and the official [`hindsight-client` Python SDK](https://hindsight.vectorize.io/)
 - `python-dotenv` for optional local `.env` loading
 
 ## Setup
@@ -61,7 +61,7 @@ Edit `.env` locally and set values from your Hindsight Cloud account:
 
 ```dotenv
 HINDSIGHT_API_KEY=your-real-key
-HINDSIGHT_BASE_URL=https://api.hindsight.ai
+HINDSIGHT_BASE_URL=https://api.hindsight.vectorize.io
 HINDSIGHT_BANK_ID=supportrecall
 ```
 
@@ -115,6 +115,6 @@ See [Demo Script](docs/DEMO_SCRIPT.md) for a reproducible walkthrough. Real Clou
 
 ## Limits and verification
 
-The examples are fictional and the application has no authentication, roles, deletion/retention controls, or deployment configuration. Protect customer text when configuring a real service. Hindsight Cloud behavior has not been verified with credentials; no successful memory result, customer outcome, benchmark, or deployment is claimed. In this package pass, `compileall` completed and a headless Streamlit HTTP smoke check returned 200. Interactive browser behavior was not verified, and there is no formal project test suite.
+The examples are fictional and the application has no authentication, roles, deletion/retention controls, or deployment configuration. Protect customer text when configuring a real service. Hindsight Cloud behavior has not been verified with credentials; no successful memory result, customer outcome, benchmark, or deployment is claimed. In this package pass, `compileall` completed, a headless Streamlit HTTP smoke check returned 200, and a standard-library unittest confirmed each service construction creates a fresh SDK client. Interactive browser behavior was not verified.
 
 The project source and documentation are published on the public [`main` branch](https://github.com/nagasrikarm-arch/supportrecall-hindsight). No Streamlit Community Cloud deployment or public demo URL is available yet.
